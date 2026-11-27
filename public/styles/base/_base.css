@@ -1,0 +1,158 @@
+:root {
+	/* PRIMARY */
+	--p-color: #155DFC;
+	--p-hover: #1447E6;
+	--p-active: #2B7FFF;
+	--p-disable: #698DCA;
+
+	/* SECONDARY */
+	--s-color: #1E2939;
+	--s-hover: #364153;
+	--s-active: #4A5565;
+	--s-disable: #636B78;
+
+	/* WHITE */
+	--w-color: #FFFFFF;
+	--w-hover: #F9FAFB;
+	--w-active: #D1D5DC;
+	--w-disable: #E5E7EB;
+
+	/* BLACK */
+	--b-color: #000000;
+	--b-hover: #101828;
+	--b-active: #1E2939;
+	--b-disable: #4B5563;
+
+	/* DARK */
+	--d-color: #101828;
+	--d-hover: #1E2939;
+	--d-active: #364153;
+	--d-disable: #57606F;
+
+	/* LIGHT */
+	--l-color: #F9FAFB;
+	--l-hover: #D1D5DC;
+	--l-active: #99A1AF;
+	--l-disable: #E5E9F0;
+
+	/* GREEN */
+	--g-color: #00A63E;
+	--g-hover: #008236;
+	--g-active: #05DF72;
+	--g-disable: #5CA878;
+
+	/* ORANGE / YELLOW */
+	--o-color: #D08700;
+	--o-hover: #FDC700;
+	--o-active: #FFDF20;
+	--o-disable: #C4A25E;
+
+	/* RED */
+	--r-color: #E7000B;
+	--r-hover: #C10007;
+	--r-active: #FF6467;
+	--r-disable: #C7686D;
+
+
+	/* BORDER RADIUS */
+	--b-radius1: 6px;
+	--b-radius2: 8px;
+	--b-radius3: 12px;
+	--b-radius4: 16px;
+	--b-radius5: 999px;
+
+
+	/* BOX SHADOW */
+	--b-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+	--t-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+:root[theme="dark"] {
+	/* PRIMARY */
+	--p-color: #51A2FF;
+	--p-hover: #2B7FFF;
+	--p-active: #8EC5FF;
+	--p-disable: #3A5A82;
+
+	/* SECONDARY */
+	--s-color: #6A7282;
+	--s-hover: #99A1AF;
+	--s-active: #D1D5DC;
+	--s-disable: #464B56;
+
+	/* WHITE */
+	--w-color: #FFFFFF;
+	--w-hover: #F9FAFB;
+	--w-active: #D1D5DC;
+	--w-disable: #8C929C;
+
+	/* BLACK */
+	--b-color: #000000;
+	--b-hover: #101828;
+	--b-active: #1E2939;
+	--b-disable: #2C313A;
+
+	/* DARK */
+	--d-color: #1E2939;
+	--d-hover: #364153;
+	--d-active: #4A5565;
+	--d-disable: #2B3340;
+
+	/* LIGHT */
+	--l-color: #F9FAFB;
+	--l-hover: #D1D5DC;
+	--l-active: #99A1AF;
+	--l-disable: #7A828E;
+
+	/* GREEN */
+	--g-color: #05DF72;
+	--g-hover: #00A63E;
+	--g-active: #7BF1A8;
+	--g-disable: #2E6F4E;
+
+	/* ORANGE / YELLOW */
+	--o-color: #FDC700;
+	--o-hover: #D08700;
+	--o-active: #FFDF20;
+	--o-disable: #7D682B;
+
+	/* RED */
+	--r-color: #FF6467;
+	--r-hover: #E7000B;
+	--r-active: #FFA2A2;
+	--r-disable: #824446;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: 0;
+	text-decoration: none;
+	outline: none;
+	font-family: Roboto, sans-serif;
+	color: var(--w-color);
+}
+
+img,
+input,
+textarea,
+select,
+video,
+audio,
+iframe {
+	width: 100%;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+	width: auto;
+	--web-kit-appearance: none;
+}
+
+body {
+	background-color: var(--d-color);
+	background-image: url("../../img/body-icon.svg");
+	background-size: contain;
+	background-repeat: no-repeat;
+}

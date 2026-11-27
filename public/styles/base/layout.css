@@ -1,0 +1,68 @@
+.container {
+	width: 100%;
+	max-width: 1200px;
+	padding: 20px;
+	margin: auto;
+	height: 100%;
+	min-height: 100%;
+	max-height: 100%;
+
+	position: relative;
+	box-sizing: border-box;
+}
+
+.row
+{
+	display: flex;
+	flex-wrap: wrap;
+}
+
+
+/* SCREEN WIDTH */
+.s-1 {
+	width: 8.33%;
+}
+
+.s-2 {
+	width: 16.66%;
+}
+
+.s-3 {
+	width: 25%;
+}
+
+.s-4 {
+	width: 33.33%;
+}
+
+.s-5 {
+	width: 41.65%;
+}
+
+.s-6 {
+	width: 50%;
+}
+
+.s-7 {
+	width: 58.31%;
+}
+
+.s-8 {
+	width: 66.64%;
+}
+
+.s-9 {
+	width: 75%;
+}
+
+.s-10 {
+	width: 80.33%;
+}
+
+.s-11 {
+	width: 91.63%;
+}
+
+.s-12 {
+	width: 100%;
+}

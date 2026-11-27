@@ -1,0 +1,24 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* BASE STYLES */
+@import "./base/_base.css";
+@import "./base/colors.css";
+@import "./base/flex.css";
+@import "./base/helper.css";
+@import "./base/layout.css";
+@import "./base/sizing.css";
+@import "./base/spacing.css";
+@import "./base/text.css";
+
+/* UI STYLES */
+@import "./ui/form.css";
+@import "./ui/popup.css";
+@import "./ui/table.css";
+
+/* CUSTOM STYLES */
+@import "./custom/custom.css";
+@import "./custom/aside.css";
+@import "./custom/home.css";
+@import "./custom/login.css";
+@import "./custom/deposits.css";

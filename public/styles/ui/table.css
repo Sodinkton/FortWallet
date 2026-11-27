@@ -1,0 +1,30 @@
+/* TABLE */
+table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+table, th, td {
+    border-collapse: collapse;
+}
+
+th {
+    font-size: 14px;
+    font-weight: 500;
+
+    color: var(--d-active);
+}
+
+td, th {
+    padding: 14px 0;
+    text-align: center;
+}
+
+td {
+    font-weight: 600;
+}
+
+thead tr th:first-child,
+tbody tr td:first-child {
+    text-align: left;
+}

@@ -1,0 +1,9 @@
+.login-form
+{
+    height: 100vh;
+
+    background-image: url("../../img/login-icon.svg");
+    background-size: auto 100%;
+    background-position: left;
+    background-repeat: no-repeat;
+}

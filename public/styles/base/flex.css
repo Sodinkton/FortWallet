@@ -1,0 +1,140 @@
+/* /// Flex /// */
+.df {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.df-r {
+    display: flex;
+    flex-wrap: wrap-reverse;
+}
+
+.df-n {
+    display: flex;
+}
+
+
+/* FLEX DIRECTION */
+.df-dc {
+    flex-direction: column;
+}
+
+.df-dcr {
+    flex-direction: column-reverse;
+}
+
+.df-dr {
+    flex-direction: row;
+}
+
+.df-drr {
+    flex-direction: row-reverse;
+}
+
+
+/* JUSTIFY CONTENT */
+.df-js {
+    justify-content: flex-start;
+}
+
+.df-je {
+    justify-content: flex-end;
+}
+
+.df-jc {
+    justify-content: center;
+}
+
+.df-jsa {
+    justify-content: space-around;
+}
+
+.df-jsb {
+    justify-content: space-between;
+}
+
+.df-jse {
+    justify-content: space-evenly;
+}
+
+
+/* ALIGN ITEMS */
+.df-as {
+    align-items: flex-start;
+}
+
+.df-ae {
+    align-items: flex-end;
+}
+
+.df-ac {
+    align-items: center;
+}
+
+
+/* ALIGN CONTENT */
+.df-cs {
+    align-content: flex-start;
+}
+
+.df-ce {
+    align-content: flex-end;
+}
+
+.df-cc {
+    align-content: center;
+}
+
+.df-csb {
+    align-content: space-between;
+}
+
+.df-csa {
+    align-content: space-around;
+}
+
+
+/* FLEX GAP */
+.gap-4 {
+	gap: 4px;
+}
+
+.gap-6 {
+	gap: 6px;
+}
+
+.gap-8 {
+	gap: 8px;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+.gap-15 {
+    gap: 15px;
+}
+
+.gap-20 {
+    gap: 20px;
+}
+
+.gap-25 {
+    gap: 25px;
+}
+
+.gap-30 {
+    gap: 30px;
+}
+
+.gap-35 {
+    gap: 35px;
+}
+
+.gap-40 {
+    gap: 40px;
+}
+
+.gap-75 {
+    gap: 75px;
+}

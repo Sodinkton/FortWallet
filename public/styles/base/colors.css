@@ -1,0 +1,92 @@
+/* TEXT COLOR */
+.t-inherit {
+    color: inherit;
+}
+
+.t-white {
+    color: var(--w-color) !important;
+}
+
+.t-black {
+    color: var(--b-color) !important;
+}
+
+.t-dark {
+    color: var(--d-color) !important;
+}
+
+.t-dark_active {
+    color: var(--d-active) !important;
+}
+
+.t-light {
+    color: var(--l-color) !important;
+}
+
+.t-light__hover {
+    color: var(--l-hover) !important;
+}
+
+.t-primary {
+    color: var(--p-color) !important;
+}
+
+.t-secondary {
+    color: var(--s-color) !important;
+}
+
+.t-secondary__hover {
+    color: var(--s-hover) !important;
+}
+
+.t-secondary__active {
+    color: var(--s-active) !important;
+}
+
+.t-success {
+    color: var(--g-color) !important;
+}
+
+.t-error {
+    color: var(--r-color) !important;
+}
+
+
+/* BACKGROUND COLOR */
+.bg-white {
+    background-color: var(--w-color) !important;
+}
+
+.bg-black {
+    background-color: var(--b-color) !important;
+}
+
+.bg-dart {
+    background-color: var(--d-color) !important;
+}
+
+.bg-light {
+    background-color: var(--l-color) !important;
+}
+
+.bg-primary {
+    background-color: var(--p-color) !important;
+}
+
+.bg-secondary {
+    background-color: var(--s-color) !important;
+}
+
+.bg-success {
+    background-color: var(--g-color) !important;
+}
+
+.bg-error {
+    background-color: var(--r-color) !important;
+}
+
+
+/* SHADOWS */
+.b-sh {
+    box-shadow: var(--b-shadow) !important;
+}

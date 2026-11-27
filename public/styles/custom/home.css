@@ -1,0 +1,52 @@
+.home
+{
+    display: grid;
+    grid-template-columns: 5fr 2fr;
+}
+
+.info-icon
+{
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(176, 176, 176, 0.2);
+}
+
+.card-chart
+{
+    height: 340px;
+}
+
+.card-item
+{
+    margin: 20px 0;
+
+    .item-info
+    {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        margin-bottom: 14px;     
+    }
+}
+
+progress {
+    height: 8px;
+    border-radius: 999px;
+
+    &::-webkit-progress-bar {
+        border-radius: 999px;
+        background-color: var(--s-hover);
+    }
+
+    &::-webkit-progress-value {
+        border-radius: 999px;
+        background-color: var(--p-color);
+    }
+}

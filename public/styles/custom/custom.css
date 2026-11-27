@@ -1,0 +1,27 @@
+.layout
+{
+    width: 100%;
+    height: 100vh;
+}
+
+.layout-body
+{
+    width: calc(100% - 300px);
+}
+
+.body-content
+{
+    height: calc(100vh - 108px);
+}
+
+.body-content .container
+{
+    padding: 0 20px;
+    overflow-y: auto;
+}
+
+.card
+{
+    border-radius: 16px;
+    background-color: rgba(28, 28, 28, 0.5);
+}

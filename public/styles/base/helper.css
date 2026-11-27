@@ -1,0 +1,39 @@
+/* BORDER RADIUS */
+.br-0 {
+    border-radius: 0 !important;
+}
+
+.br-6 {
+    border-radius: var(--b-radius1);
+}
+
+.br-8 {
+    border-radius: var(--b-radius2);
+}
+
+.br-12 {
+    border-radius: var(--b-radius3);
+}
+
+.br-16 {
+    border-radius: var(--b-radius4);
+}
+
+.br-999 {
+    border-radius: var(--b-radius5);
+}
+
+
+/* POSITION */
+.p-fixed {
+    position: fixed;
+    z-index: 1000;
+}
+
+.p-absolute {
+    position: absolute;
+}
+
+.p-relative {
+    position: relative;
+}

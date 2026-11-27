@@ -1,0 +1,109 @@
+/* TEXT ALIGN */
+.t-center {
+    text-align: center;
+}
+
+.t-left {
+    text-align: left;
+}
+
+.t-right {
+    text-align: right;
+}
+
+/* TEXT TRANSFORM */
+.t-normal {
+    text-transform: normal;
+}
+
+.t-upper {
+	text-transform: uppercase;
+}
+
+.t-lower {
+	text-transform: lowercase;
+}
+
+.t-capital {
+    text-transform: capitalize;
+}
+
+
+/* TEXT WEIGHT */
+.fw-normal {
+    font-weight: normal;
+}
+
+.fw-bold {
+	font-weight: bold;
+}
+
+.fw-light {
+    font-weight: lighter;
+}
+
+.fw-100 {
+    font-weight: 100;
+}
+
+.fw-200 {
+    font-weight: 200;
+}
+
+.fw-300 {
+    font-weight: 300;
+}
+
+.fw-400 {
+    font-weight: 400;
+}
+
+.fw-500 {
+    font-weight: 500;
+}
+
+.fw-600 {
+    font-weight: 600;
+}
+
+.fw-700 {
+    font-weight: 700;
+}
+
+.fw-800 {
+    font-weight: 800;
+}
+
+.fw-900 {
+    font-weight: 900;
+}
+
+
+/* FONT SIZE */
+.fs-1 {
+	font-size: clamp(24px, 1.2727rem + 1.1364vw, 32px) !important;
+}
+
+.fs-2 {
+	font-size: clamp(18px, 0.9545rem + 0.8523vw, 24px) !important;
+}
+
+.fs-3 {
+	font-size: clamp(14px, 0.7614rem + 0.5682vw, 18px) !important;
+}
+
+.fs-4 {
+	font-size: clamp(12px, 0.6932rem + 0.2841vw, 14px) !important;
+}
+
+.fs-5 {
+	font-size: clamp(10px, 0.5682rem + 0.2841vw, 12px) !important;
+}
+
+.fs-6 {
+    font-size: clamp(8px, 0.4432rem + 0.2841vw, 10px);
+}
+
+.fs-7 {
+    font-size: clamp(16px, 0.9167rem + 0.4167vw, 20px);
+}
